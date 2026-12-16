@@ -56,6 +56,20 @@ export const SOCIALS = [
 
 export const photos: Photo[] = [
   {
+    id: "107-window-to-sunrise",
+    title: "Window To Sunrise",
+    caption: "A single window frames the sunrise, where plants reach toward light. The bold red border contrasts with the cool blue tones of the blocks.",
+    alt: "The photograph captures a three-story brick building under a deep blue sky, framed by a bold red border that amplifies its visual impact. The structure’s weathered facade—marked by patches of exposed brick and subtle texture—contrasts with two illuminated windows: one reveals a soft, sunlit sky with delicate tree silhouettes, while the other glows with warm interior light. A low hedge and streetlamp anchor the foreground, grounding the composition in urban stillness. The monochromatic blue tonal range, paired with the vibrant red mat, creates a striking dichotomy between the building’s cool exterior and the warmth of the sky within.",
+    date: "2026-12-15",
+    time: "",
+    fileId: "NIO_5990.NEF",
+    tags: ["visualexcellencephotography", "EyeInTheCity", "FineArtCollectors", "CuratedArt"],
+    src: "/images/107-window-to-sunrise.webp",
+    w: 2550, h: 3300,
+    series: "builders" as SeriesId,
+    bskyUrl: "https://bsky.app/profile/dadasese69.bsky.social/post/3n4pzk4qy422l",
+  },
+  {
     id: "106-autumns-silver-hair",
     title: "Autumn’s Silver Hair",
     caption: "A reflection of time, human dimension to plants and concrete, while revealing the subtle poetry hidden in everyday landscapes.",
