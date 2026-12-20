@@ -56,6 +56,20 @@ export const SOCIALS = [
 
 export const photos: Photo[] = [
   {
+    id: "108-none-fixture",
+    title: "None Fixture",
+    caption: "A black pigeon unveiling the city’s furniture. A telling smile in frame.",
+    alt: "A pigeon sits on the hood of a street lamp whose bulb glows orange. The scene is washed in deep blue: a dark, tall building rises at left with a small tree at its base. The photograph is set in the centre of a solid crimson page.",
+    date: "2026-12-19",
+    time: "07:52:47",
+    fileId: "NIO_5988.NEF",
+    tags: ["visualexcellencephotography", "EyeInTheCity", "FineArtCollectors", "CuratedArt"],
+    src: "/images/108-none-fixture.webp",
+    w: 2550, h: 3300,
+    series: "commons" as SeriesId,
+    bskyUrl: "https://bsky.app/profile/dadasese69.bsky.social/post/3n4zwu5l7gk2w",
+  },
+  {
     id: "107-window-to-sunrise",
     title: "Window To Sunrise",
     caption: "A single window frames the sunrise, where plants reach toward light. The bold red border contrasts with the cool blue tones of the blocks.",
